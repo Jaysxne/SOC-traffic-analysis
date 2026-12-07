@@ -13,11 +13,11 @@ You retrieve a packet capture (pcap) of traffic from the associated Windows host
 
 The characteristics of this environment are:
 
-**LAN segment range** :  10.11.10[.]0/24   (10.11.10[.]0 through 10.11.10[.]255)
-**Domain**:  theluckyturkey[.]com
-**AD environment name**:  THELUCKYTURKEY
-**Active Directory (AD) domain controller**:  10.11.10[.]10 - LUCKYTURKEY-DC
-**LAN segment gateway**:  10.11.10[.]1
+**LAN segment range**:  10.11.10[.]0/24   (10.11.10[.]0 through 10.11.10[.]255) \
+**Domain**:  theluckyturkey[.]com \
+**AD environment name**:  THELUCKYTURKEY \
+**Active Directory (AD) domain controller**:  10.11.10[.]10 - LUCKYTURKEY-DC \
+**LAN segment gateway**:  10.11.10[.]1 \
 **LAN segment broadcast address**:  10.11.10[.]255
 
 ## Affected host
