@@ -1,0 +1,8 @@
+# Exclude excerise files or malware
+*.pcap
+*.pcapng
+*.cap
+*.zip
+*.exe
+*.dll
+*.bin
